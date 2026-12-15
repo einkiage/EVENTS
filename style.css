@@ -1,0 +1,35 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  
+  gap: 1.5rem;                            
+  max-width: 900px;
+  margin: 0 ;                         
+  padding: 1rem;
+  background-color: bisque;
+}
+
+.card {
+  aspect-ratio: 1 / 1;                    
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  padding: 1rem;
+  box-sizing: border-box;
+
+  display: flex;                          
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+}
+
+.card h3,
+.card p {
+  margin: 0;                              
+}
+
+.card button {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
