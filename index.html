@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Supermarket Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Supermarket Cart</h1>
+  <div id="products" class="grid"></div>
+
+  <section id="summary">
+    <h2>Cart Summary</h2>
+    <p>Items: <span id="count">0</span></p>
+    <p>Subtotal: KES <span id="subtotal">0.00</span></p>
+    <p id="discountRow" hidden>Discount (10%): -KES <span id="discount">0.00</span></p>
+    <p>VAT (16%): KES <span id="vat">0.00</span></p>
+    <p class="grand">Grand total: KES <span id="grand">0.00</span></p>
+
+    <div class="promo">
+      <input id="code" type="text" placeholder="Enter code">
+      <button id="apply">Apply</button>
+    </div>
+    <p id="codeMsg"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
